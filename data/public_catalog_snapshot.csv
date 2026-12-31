@@ -1,0 +1,6 @@
+metric,value,unit,snapshot_date,source_id,note
+tracked_books,109,tracker-reported count,2026-12-23,KDPTOP,Not official or unique ASIN count
+books_on_lists_last_30d,38,tracker-reported count,2026-12-23,KDPTOP,Not sales or royalties
+median_price,2.99,USD,2026-12-23,KDPTOP,Reported catalog-level median
+middle_50pct_price_lower,0.99,USD,2026-12-23,KDPTOP,Reported lower bound of middle 50 percent
+middle_50pct_price_upper,3.99,USD,2026-12-23,KDPTOP,Reported upper bound of middle 50 percent
